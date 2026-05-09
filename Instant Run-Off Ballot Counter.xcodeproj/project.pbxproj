@@ -1,0 +1,559 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		73A12DE22E884BA200710559 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 73A12DC92E884B9E00710559 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73A12DD02E884B9E00710559;
+			remoteInfo = "Instant Run-Off Ballot Counter";
+		};
+		73A12DEC2E884BA200710559 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 73A12DC92E884B9E00710559 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73A12DD02E884B9E00710559;
+			remoteInfo = "Instant Run-Off Ballot Counter";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		73A12DD12E884B9E00710559 /* Instant Run-Off Ballot Counter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Instant Run-Off Ballot Counter.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		73A12DE12E884BA200710559 /* Instant Run-Off Ballot CounterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Instant Run-Off Ballot CounterTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		73A12DEB2E884BA200710559 /* Instant Run-Off Ballot CounterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Instant Run-Off Ballot CounterUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		73A12DD32E884B9E00710559 /* Instant Run-Off Ballot Counter */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Instant Run-Off Ballot Counter";
+			sourceTree = "<group>";
+		};
+		73A12DE42E884BA200710559 /* Instant Run-Off Ballot CounterTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Instant Run-Off Ballot CounterTests";
+			sourceTree = "<group>";
+		};
+		73A12DEE2E884BA300710559 /* Instant Run-Off Ballot CounterUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Instant Run-Off Ballot CounterUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		73A12DCE2E884B9E00710559 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DDE2E884BA200710559 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DE82E884BA200710559 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		73A12DC82E884B9E00710559 = {
+			isa = PBXGroup;
+			children = (
+				73A12DD32E884B9E00710559 /* Instant Run-Off Ballot Counter */,
+				73A12DE42E884BA200710559 /* Instant Run-Off Ballot CounterTests */,
+				73A12DEE2E884BA300710559 /* Instant Run-Off Ballot CounterUITests */,
+				73A12DD22E884B9E00710559 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		73A12DD22E884B9E00710559 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				73A12DD12E884B9E00710559 /* Instant Run-Off Ballot Counter.app */,
+				73A12DE12E884BA200710559 /* Instant Run-Off Ballot CounterTests.xctest */,
+				73A12DEB2E884BA200710559 /* Instant Run-Off Ballot CounterUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		73A12DD02E884B9E00710559 /* Instant Run-Off Ballot Counter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73A12DF52E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot Counter" */;
+			buildPhases = (
+				73A12DCD2E884B9E00710559 /* Sources */,
+				73A12DCE2E884B9E00710559 /* Frameworks */,
+				73A12DCF2E884B9E00710559 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				73A12DD32E884B9E00710559 /* Instant Run-Off Ballot Counter */,
+			);
+			name = "Instant Run-Off Ballot Counter";
+			packageProductDependencies = (
+			);
+			productName = "Instant Run-Off Ballot Counter";
+			productReference = 73A12DD12E884B9E00710559 /* Instant Run-Off Ballot Counter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		73A12DE02E884BA200710559 /* Instant Run-Off Ballot CounterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73A12DF82E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot CounterTests" */;
+			buildPhases = (
+				73A12DDD2E884BA200710559 /* Sources */,
+				73A12DDE2E884BA200710559 /* Frameworks */,
+				73A12DDF2E884BA200710559 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				73A12DE32E884BA200710559 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				73A12DE42E884BA200710559 /* Instant Run-Off Ballot CounterTests */,
+			);
+			name = "Instant Run-Off Ballot CounterTests";
+			packageProductDependencies = (
+			);
+			productName = "Instant Run-Off Ballot CounterTests";
+			productReference = 73A12DE12E884BA200710559 /* Instant Run-Off Ballot CounterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		73A12DEA2E884BA200710559 /* Instant Run-Off Ballot CounterUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73A12DFB2E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot CounterUITests" */;
+			buildPhases = (
+				73A12DE72E884BA200710559 /* Sources */,
+				73A12DE82E884BA200710559 /* Frameworks */,
+				73A12DE92E884BA200710559 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				73A12DED2E884BA200710559 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				73A12DEE2E884BA300710559 /* Instant Run-Off Ballot CounterUITests */,
+			);
+			name = "Instant Run-Off Ballot CounterUITests";
+			packageProductDependencies = (
+			);
+			productName = "Instant Run-Off Ballot CounterUITests";
+			productReference = 73A12DEB2E884BA200710559 /* Instant Run-Off Ballot CounterUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		73A12DC92E884B9E00710559 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					73A12DD02E884B9E00710559 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					73A12DE02E884BA200710559 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 73A12DD02E884B9E00710559;
+					};
+					73A12DEA2E884BA200710559 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 73A12DD02E884B9E00710559;
+					};
+				};
+			};
+			buildConfigurationList = 73A12DCC2E884B9E00710559 /* Build configuration list for PBXProject "Instant Run-Off Ballot Counter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 73A12DC82E884B9E00710559;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 73A12DD22E884B9E00710559 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				73A12DD02E884B9E00710559 /* Instant Run-Off Ballot Counter */,
+				73A12DE02E884BA200710559 /* Instant Run-Off Ballot CounterTests */,
+				73A12DEA2E884BA200710559 /* Instant Run-Off Ballot CounterUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		73A12DCF2E884B9E00710559 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DDF2E884BA200710559 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DE92E884BA200710559 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		73A12DCD2E884B9E00710559 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DDD2E884BA200710559 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73A12DE72E884BA200710559 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		73A12DE32E884BA200710559 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73A12DD02E884B9E00710559 /* Instant Run-Off Ballot Counter */;
+			targetProxy = 73A12DE22E884BA200710559 /* PBXContainerItemProxy */;
+		};
+		73A12DED2E884BA200710559 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73A12DD02E884B9E00710559 /* Instant Run-Off Ballot Counter */;
+			targetProxy = 73A12DEC2E884BA200710559 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		73A12DF32E884BA300710559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		73A12DF42E884BA300710559 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		73A12DF62E884BA300710559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Instant Run-Off Ballot Counter/Preview Content\"";
+				DEVELOPMENT_TEAM = FHFAQCZ5K4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-Counter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		73A12DF72E884BA300710559 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Instant Run-Off Ballot Counter/Preview Content\"";
+				DEVELOPMENT_TEAM = FHFAQCZ5K4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-Counter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		73A12DF92E884BA300710559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-CounterTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Instant Run-Off Ballot Counter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Instant Run-Off Ballot Counter";
+			};
+			name = Debug;
+		};
+		73A12DFA2E884BA300710559 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-CounterTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Instant Run-Off Ballot Counter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Instant Run-Off Ballot Counter";
+			};
+			name = Release;
+		};
+		73A12DFC2E884BA300710559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-CounterUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Instant Run-Off Ballot Counter";
+			};
+			name = Debug;
+		};
+		73A12DFD2E884BA300710559 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.df.Instant-Run-Off-Ballot-CounterUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Instant Run-Off Ballot Counter";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		73A12DCC2E884B9E00710559 /* Build configuration list for PBXProject "Instant Run-Off Ballot Counter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73A12DF32E884BA300710559 /* Debug */,
+				73A12DF42E884BA300710559 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73A12DF52E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot Counter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73A12DF62E884BA300710559 /* Debug */,
+				73A12DF72E884BA300710559 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73A12DF82E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot CounterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73A12DF92E884BA300710559 /* Debug */,
+				73A12DFA2E884BA300710559 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73A12DFB2E884BA300710559 /* Build configuration list for PBXNativeTarget "Instant Run-Off Ballot CounterUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73A12DFC2E884BA300710559 /* Debug */,
+				73A12DFD2E884BA300710559 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 73A12DC92E884B9E00710559 /* Project object */;
+}
