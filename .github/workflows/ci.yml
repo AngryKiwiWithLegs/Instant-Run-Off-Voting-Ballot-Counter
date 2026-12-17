@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show available schemes and simulators
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project "Instant Run-Off Ballot Counter.xcodeproj"
+      - name: Build app and run unit tests
+        run: |
+          set -o pipefail
+          DEST_ID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          ios = sorted((k for k in devices if "iOS" in k), reverse=True)
+          print(next(d["udid"] for k in ios for d in devices[k] if d["name"].startswith("iPhone")))')
+          xcodebuild test \
+            -project "Instant Run-Off Ballot Counter.xcodeproj" \
+            -scheme "Instant Run-Off Ballot Counter" \
+            -destination "id=$DEST_ID" \
+            -only-testing:"Instant Run-Off Ballot CounterTests" \
+            CODE_SIGNING_ALLOWED=NO

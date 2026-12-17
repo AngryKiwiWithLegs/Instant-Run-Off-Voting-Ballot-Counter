@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct Instant_Run_Off_Ballot_CounterApp: App {
+    @State private var store = ElectionStore()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(store: store)
         }
     }
 }
